@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-CarStart - EV Analytics Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <div class="logo-icon me-2">
+                    <i class="bi bi-ev-station-fill"></i>
+                </div>
+                <span class="fw-bold">E-CarStart</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dashboard">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#story">Story</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary px-4" href="#dashboard">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-6 py-5">
+                    <div class="badge bg-primary-subtle text-primary mb-3 px-3 py-2">
+                        <i class="bi bi-lightning-charge-fill me-1"></i> Next-Gen EV Analytics
+                    </div>
+                    <h1 class="display-3 fw-bold mb-4">
+                        We offer modern <span class="text-primary">Analytics solutions</span> for Electric Vehicles
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        Transform your electric vehicle fleet management with real-time analytics, 
+                        comprehensive charging insights, and predictive range optimization.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <a href="#dashboard" class="btn btn-primary btn-lg px-4">
+                            Get Started <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                
+                    </div>
+                    <div class="row g-4 mt-4">
+                        <div class="col-4">
+                            <h3 class="fw-bold text-primary mb-0">50K+</h3>
+                            <p class="text-muted small mb-0">Vehicles Tracked</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-primary mb-0">98%</h3>
+                            <p class="text-muted small mb-0">Accuracy Rate</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-primary mb-0">24/7</h3>
+                            <p class="text-muted small mb-0">Live Monitoring</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-container position-relative">
+                        <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&h=600&fit=crop&q=80" 
+                             alt="Electric Vehicle Charging" 
+                             class="img-fluid rounded-4 shadow-lg">
+                        <div class="floating-card card shadow position-absolute">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="icon-box bg-success text-white rounded-3 p-3 me-3">
+                                    <i class="bi bi-lightning-charge-fill fs-4"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Real-time Charging</h6>
+                                    <small class="text-muted">Live monitoring active</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-card-2 card shadow position-absolute">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="icon-box bg-primary text-white rounded-3 p-3 me-3">
+                                    <i class="bi bi-graph-up fs-4"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">98% Efficiency</h6>
+                                    <small class="text-success">+12% this month</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2">E-CAR START</span>
+                    <h2 class="display-5 fw-bold mb-4">
+                        E-Cart Start is a <span class="text-primary">complete analytics tool</span> for electric vehicles all over the world
+                    </h2>
+                </div>
+            </div>
+            
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <p class="lead text-muted mb-4">
+                        The Electric Vehicle (EV) is not new, but it has been receiving significantly 
+                        more attention in recent years. Advances in both EV analytics and battery 
+                        technologies have led to increased automotive market share.
+                    </p>
+                    <p class="text-muted mb-4">
+                        The modern mechatronic vehicle marries electrical storage and propulsion systems with 
+                        electronic sensors, controls, and actuators, integrated closely with software, 
+                        secure data transfer, and data analysis, to form a comprehensive 
+                        transportation solution.
+                    </p>
+                    <p class="text-muted mb-4">
+                        Advances in all these areas have contributed to the overall rise of EVs, but 
+                        the common thread that runs through all these elements is <strong>data analytics</strong>.
+                    </p>
+                    <a href="#dashboard" class="btn btn-primary">
+                        Explore Dashboard <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&h=600&fit=crop&q=80" 
+                             alt="EV Charging Station" 
+                             class="img-fluid rounded-4 shadow-lg">
+                        <div class="card shadow position-absolute bottom-0 start-0 m-4" style="max-width: 250px;">
+                            <div class="card-body">
+                                <h4 class="fw-bold text-primary mb-1">2.5M+</h4>
+                                <p class="text-muted small mb-0">Data Points Analyzed Daily</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-primary-subtle text-primary rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-plug-fill fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Charging Analytics</h5>
+                            <p class="text-muted mb-0">Monitor charging patterns, costs, and efficiency across your fleet</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-success-subtle text-success rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-speedometer2 fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Range Optimization</h5>
+                            <p class="text-muted mb-0">Predictive range analysis based on driving patterns and conditions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-warning-subtle text-warning rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-lightbulb-fill fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Smart Insights</h5>
+                            <p class="text-muted mb-0">AI-powered recommendations for optimal vehicle performance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <div class="card-body text-center p-4">
+                            <div class="icon-box bg-info-subtle text-info rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-globe fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Global Coverage</h5>
+                            <p class="text-muted mb-0">Supporting EV analytics worldwide with localized data</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+     <section id="dashboard" class="py-5 bg-light"></section>
+     <div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-12 text-center">
+    <div class="content-wrapper">
+  <h2>EV Charging & Range Dashboard</h2>
+
+  <div id="dashboardContainer"></div>
+
+  <!-- Your Tableau Dashboard Script -->
+   <div class='tableauPlaceholder' id='viz1770480375194' style='position: relative'>
+    <noscript><a href='#'>
+        <img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book2_17704750843440&#47;Dashboard1&#47;1_rss.png' style='border: none' />
+        </a>
+        </noscript>
+        <object class='tableauViz'  style='display:none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> 
+            <param name='embed_code_version' value='3' /> 
+            <param name='site_root' value='' />
+            <param name='name' value='Book2_17704750843440&#47;Dashboard1' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='yes' />
+            <param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book2_17704750843440&#47;Dashboard1&#47;1.png' /> 
+            <param name='animate_transition' value='yes' />
+            <param name='display_static_image' value='yes' />
+            <param name='display_spinner' value='yes' />
+            <param name='display_overlay' value='yes' />
+            <param name='display_count' value='yes' />
+            <param name='language' value='en-US' />
+            </object>
+            </div>                
+            <script type='text/javascript'>                    
+            var divElement = document.getElementById('viz1770480375194');                    
+            var vizElement = divElement.getElementsByTagName('object')[0];  
+            if (divElement.offsetWidth > 800) {
+                vizElement.style.width = '100%';
+                vizElement.style.maxWidth = '1200px';
+                vizElement.style.height = '2000px';
+            }
+            else if (divElement.offsetWidth > 500) {
+                vizElement.style.width_toggle = '100%';
+                vizElement.style.maxWidth = '1200px';
+                vizElement.style.height = '2000px';
+            }
+            else {
+                vizElement.style.width = '100%';
+                vizElement.style.maxWidth = '1200px';
+                vizElement.style.height = '2427px';
+            }
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+            </script>
+            </div>
+            </div></div></div>
+<section id="story" class="py-5 bg-light"></section>
+<div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-12 text-center">
+<div class="content-wrapper">
+  <h2>EV Analytics Story</h2>
+
+  <div id="storyContainer"></div>
+
+  <!-- Your Tableau Story Script -->
+   <div style="display:flex; justify-content:center;">
+  <div class='tableauPlaceholder' id='viz1770480601396' style='position: relative'><noscript><a href='#'><img alt='Story of Electric Cars in India ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;St&#47;Story2_17704756339580&#47;StoryofElectricCarsinIndia&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Story2_17704756339580&#47;StoryofElectricCarsinIndia' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;St&#47;Story2_17704756339580&#47;StoryofElectricCarsinIndia&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1770480601396');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.maxWidth='1200px';vizElement.style.height='700px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+</div>
+</div>
+<div class="row justify-content-center mb-5">
+    <div class="col-12">
+        </div>
+
+    <div class="col-lg-10 mt-4 text-center">
+        <h2 class="mb-3">Our EV Journey</h2>
+        <p class="lead text-muted">
+            The data presented above illustrates the transformative growth of the electric vehicle industry. 
+            From market leaders to emerging startups, the shift toward sustainable transport is accelerating 
+            faster than ever before.
+        </p>
+        <p>
+            Explore the tabs in the story above to see how different brands compare in terms of global 
+            reach and technological innovation.
+        </p>
+    </div>
+</div>
+            <!-- Impact Stats -->
+            <div class="row g-4 mt-5">
+                <div class="col-md-3 col-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="bi bi-ev-front text-primary fs-1 mb-3"></i>
+                            <h3 class="fw-bold mb-1">50,000+</h3>
+                            <p class="text-muted small mb-0">Vehicles Monitored</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="bi bi-globe text-success fs-1 mb-3"></i>
+                            <h3 class="fw-bold mb-1">150+</h3>
+                            <p class="text-muted small mb-0">Countries Served</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="bi bi-bar-chart text-warning fs-1 mb-3"></i>
+                            <h3 class="fw-bold mb-1">2.5M+</h3>
+                            <p class="text-muted small mb-0">Daily Data Points</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="bi bi-award text-info fs-1 mb-3"></i>
+                            <h3 class="fw-bold mb-1">98%</h3>
+                            <p class="text-muted small mb-0">Customer Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div></div></div></div>
+    </section>
+
+    <!-- Team Section -->
+   <section id="team" class="py-5 bg-light"></section>
+  <div class="container text-center">
+    <h2>Minds Behind E-CarStart</h2>
+    <div class="row">
+
+      <div class="col-md-3">
+        <div class="team-member">
+          <i class="fas fa-user-circle fa-4x"></i>
+          <h5>Team Lead</h5>
+          <p>K. Dinesh</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="team-member">
+          <i class="fas fa-user-circle fa-4x"></i>
+          <p>M. Manasa</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="team-member">
+          <i class="fas fa-user-circle fa-4x"></i>
+          <p>R. Srikanth</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="team-member">
+          <i class="fas fa-user-circle fa-4x"></i>
+          <p>N. Akhila</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="team-member">
+          <i class="fas fa-user-circle fa-4x"></i>
+          <p>P. Sunny Babu</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+            <!-- Join Team CTA -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="card bg-primary text-white border-0 shadow-lg">
+                        <div class="card-body p-5 text-center">
+                            <h3 class="fw-bold mb-3">Join Our Growing Team</h3>
+                            <p class="mb-4 opacity-75">We're always looking for talented individuals passionate about electric vehicles and data analytics</p>
+                            <a href="#contact" class="btn btn-light btn-lg px-5">View Open Positions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2">
+                        <i class="bi bi-envelope me-1"></i> GET IN TOUCH
+                    </span>
+                    <h2 class="display-5 fw-bold mb-4">
+                        Contact <span class="text-primary">Us</span>
+                    </h2>
+                    <p class="lead text-muted">
+                        Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="icon-box bg-primary-subtle text-primary rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-geo-alt-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Visit Us</h5>
+                            <p class="text-muted mb-0">
+                                123 EV Innovation Drive<br>
+                                San Francisco, CA 94105<br>
+                                United States
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="icon-box bg-success-subtle text-success rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-telephone-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Call Us</h5>
+                            <p class="text-muted mb-2">
+                                <strong>Sales:</strong> +1 (555) 123-4567
+                            </p>
+                            <p class="text-muted mb-0">
+                                <strong>Support:</strong> +1 (555) 765-4321
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="icon-box bg-warning-subtle text-warning rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="bi bi-envelope-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Email Us</h5>
+                            <p class="text-muted mb-2">
+                                <strong>General:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="80e9eee6efc0e5ade3e1f2f3f4e1f2f4aee3efed">[email&#160;protected]</a>
+                            </p>
+                            <p class="text-muted mb-0">
+                                <strong>Support:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="88fbfdf8f8e7fafcc8eda5ebe9fafbfce9fafca6ebe7e5">[email&#160;protected]</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-5">
+                            <form id="contactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Full Name *</label>
+                                        <input type="text" class="form-control form-control-lg" placeholder="John Doe" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Email Address *</label>
+                                        <input type="email" class="form-control form-control-lg" placeholder="john@example.com" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Phone Number</label>
+                                        <input type="tel" class="form-control form-control-lg" placeholder="+1 (555) 000-0000">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Company</label>
+                                        <input type="text" class="form-control form-control-lg" placeholder="Your Company">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label fw-bold">Subject *</label>
+                                        <input type="text" class="form-control form-control-lg" placeholder="How can we help you?" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label fw-bold">Message *</label>
+                                        <textarea class="form-control form-control-lg" rows="5" placeholder="Tell us more about your needs..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg px-5 w-100">
+                                            <i class="bi bi-send me-2"></i> Send Message
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="logo-icon me-2 text-primary">
+                            <i class="bi bi-ev-station-fill fs-3"></i>
+                        </div>
+                        <span class="fw-bold fs-4">E-CarStart</span>
+                    </div>
+                    <p class="text-white-50 mb-3">
+                        Leading the future of electric vehicle analytics with innovative solutions for fleet management and optimization.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle me-2">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle me-2">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle me-2">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#dashboard" class="text-white-50 text-decoration-none">Dashboard</a></li>
+                        <li class="mb-2"><a href="#story" class="text-white-50 text-decoration-none">Our Story</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#team" class="text-white-50 text-decoration-none">Team</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-white-50 text-decoration-none">Contact</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Careers</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Documentation</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">API</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Support</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Privacy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-12">
+                    <h6 class="fw-bold mb-3">Newsletter</h6>
+                    <p class="text-white-50 small mb-3">Stay updated with the latest EV insights</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn btn-primary" type="button">
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4 border-secondary">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="text-white-50 small mb-0">
+                        &copy; 2024 E-CarStart. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white-50 text-decoration-none small me-3">Terms of Service</a>
+                    <a href="#" class="text-white-50 text-decoration-none small me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50 text-decoration-none small">Cookie Policy</a>
+                </div>
+            </di
